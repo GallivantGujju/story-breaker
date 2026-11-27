@@ -1,0 +1,52 @@
+# Running card for a story-breaker interview. Fill it as you go.
+# Copy to drafts/story-breaker/<slug>/story-card.yaml
+# and keep it updated after each stage.
+#
+# Platforms: x_short_post | x_thread | reel_script | newsletter | other
+# If platform is other, fill platform_other.
+
+platform: ""          # x_short_post | x_thread | reel_script | newsletter | other
+platform_other: ""
+rough_length: ""
+slug: ""
+voice_samples: []     # 2 or 3 posts or short pieces in the writer's voice
+
+intake:
+  topic: ""
+
+raw_material:
+  incident: ""
+  pairing: ""
+  scraps: []
+
+core:
+  truth: ""
+  teaching_yourself: ""
+  believed_before: ""
+
+stakes:
+  if_it_went_the_other_way: ""
+  why_now: ""
+  imperfect_hero: ""
+  sympathetic_antagonist: ""
+  humanity_underneath: ""
+  tension: ""
+
+turn:
+  ending: ""
+  emotional_opposite_start: ""
+  comedy: ""
+  gut_punch: ""
+
+specific_detail:
+  moment: ""
+  line_or_object: ""
+
+takeaway:
+  written_for: ""
+  unafraid_line: ""
+  feeling_left_with: ""
+
+checkpoint_ok: false
+outline: ""
+draft_path: ""

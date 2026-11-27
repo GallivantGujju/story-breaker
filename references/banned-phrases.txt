@@ -1,0 +1,29 @@
+# One pattern per line. Lines starting with "re:" are Python regexes (case-insensitive).
+# Other lines are case-insensitive literal phrases. Used by scripts/validate.py.
+i'm excited to share
+i am excited to share
+excited to announce
+thrilled to announce
+we are thrilled
+humbled to
+proud to share
+let's dive in
+let that sink in
+here's the thing
+at its core
+in today's fast-paced
+in today's world
+game-changer
+i hope this helps
+great question
+the future looks bright
+exciting times ahead
+only time will tell
+stands as a testament
+pivotal moment
+plays a vital role
+rich tapestry
+buckle up
+a thread 🧵
+re:\b(it|this|that)(['’]s| is) not (just |merely |only )?(about )?[^.,;\n]{1,40}[,;.]\s*(it|this|that)(['’]s| is) \b
+re:\b(it|this|that) (isn['’]t|is not) (just |merely |only )?[^.,;\n]{1,40}\.\s+(it|this|that)(['’]s| is)\b

@@ -1,0 +1,52 @@
+platform: x_short_post
+platform_other: ""
+rough_length: a few tight lines
+slug: lounge-queue
+voice_samples:
+  - "I keep walking into rooms that were designed to impress me, and leaving hungry."
+  - "The line sounded wise until I heard myself repeat it."
+  - "We called it a process. It was a queue."
+
+intake:
+  topic: I watched a marketer explain a lounge as if it were a temple, then queue for the same stale pastry.
+
+raw_material:
+  incident: Last month in a Delhi airport lounge I watched a brand marketer on a call tell her team the lounge is a temple of calm, then get up and queue ten minutes for a dry croissant.
+  pairing: A line I once read about churches being built to make you feel small, then generous.
+  scraps:
+    - the croissant under the heat lamp
+    - her voice going soft when she said temple
+
+core:
+  truth: We love to name a space as sacred so we don't have to notice we are still hungry and still performing.
+  teaching_yourself: Stop dressing up a queue as a ritual.
+  believed_before: I thought I was above this, that I go to lounges for quiet, not for the story of quiet.
+
+stakes:
+  if_it_went_the_other_way: I would have kept repeating the same soft language at work and never caught myself doing it.
+  why_now: I keep seeing this in decks and in rooms I'm in.
+  imperfect_hero: I laughed at her, then I queued for the same pastry.
+  sympathetic_antagonist: She was tired, between flights, trying to sound like she had a point of view for a team that wanted one.
+  humanity_underneath: The soft voice was effort, not emptiness.
+  tension: I wanted to feel superior and I wanted the croissant.
+
+turn:
+  ending: I got the pastry. It was dry. I ate it anyway.
+  emotional_opposite_start: I felt clever spotting the performance.
+  comedy: The temple of calm, and a ten-minute queue under a heat lamp.
+  gut_punch: I was in the same queue, rehearsing a better caption for it.
+
+specific_detail:
+  moment: The croissant sat under a yellow heat lamp, edge already curling, while she said "temple" a second time.
+  line_or_object: "the lounge is a temple of calm"
+
+takeaway:
+  written_for: A friend who writes brand lines and is about to get on a flight.
+  unafraid_line: I queued too.
+  feeling_left_with: A small, useful shame, and a laugh at both of us.
+
+checkpoint_ok: true
+outline: |
+  Open on the clever spotting. Pair the temple line with the heat-lamp croissant.
+  Turn: I queued too. End on the dry pastry, not a lesson about authenticity.
+draft_path: drafts/story-breaker/lounge-queue/draft.md
